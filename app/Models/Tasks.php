@@ -12,4 +12,9 @@ class Tasks extends Model
     use HasFactory;
     protected $table='categories';
     protected $fillable=['user_id' , 'titre' , 'statut'];
+
+    public function users(){
+        return $this->belongsTo(User::class);
+    }
 }
+
